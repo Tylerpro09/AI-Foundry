@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pt
+*.tmp
+*.pause
+.env
+*.log
+build/
+dist/
+smoke_dataset.txt
